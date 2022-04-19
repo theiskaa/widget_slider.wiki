@@ -54,4 +54,7 @@ WidgetSlider(
 );
 ```
 
-![Overview](https://user-images.githubusercontent.com/59066341/163729803-9cb23ec7-0f70-4ecc-be42-22fb68f5d18f.mov)
+
+<!--
+https://user-images.githubusercontent.com/59066341/163729803-9cb23ec7-0f70-4ecc-be42-22fb68f5d18f.mov)
+-->
