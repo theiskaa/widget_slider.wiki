@@ -18,7 +18,9 @@ final indexes = List.generate(10, (index) => index+1);
 ```
 
 3. And finally put everything into the widget.
-<img align=right src="https://user-images.githubusercontent.com/59066341/163926886-e9cc640f-624a-49ff-9662-b3824f53f07a.gif">
+
+<img width=500 align=right src="https://user-images.githubusercontent.com/59066341/163926886-e9cc640f-624a-49ff-9662-b3824f53f07a.gif">
+
 ```dart
 WidgetSlider(
   controller: controller,
