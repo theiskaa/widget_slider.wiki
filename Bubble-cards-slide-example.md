@@ -1,9 +1,9 @@
 WidgetSliderThis example requires knowledge about the package's external control feature. <br>
-Please first refer to [External Control](https://github.com/anonistas/widget_slider/wiki/External-Control) article.
+Please first refer to [External Control](https://github.com/theiskaa/widget_slider/wiki/External-Control) article.
 
 ---
 
-**Note: here is the full code implementation of article -> [example/bubble_cards_example.dart](https://github.com/anonistas/widget_slider/blob/main/example/bubble_cards_example.dart)**
+**Note: here is the full code implementation of article -> [example/bubble_cards_example.dart](https://github.com/theiskaa/widget_slider/blob/main/example/bubble_cards_example.dart)**
 
 ---
 
